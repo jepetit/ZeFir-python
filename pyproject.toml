@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zefir"
+version = "0.13.3"
+description = "ZeFir: wind (NWR, SWIM) and back-trajectory (PSCF, CWT, CF) analyses – Python port of the Igor procedure"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+maps = ["cartopy"]
+china = ["cartopy", "cnmaps"]
+netcdf = ["xarray", "netCDF4"]
+gui = ["qtpy", "PyQt5"]
+ml = ["scikit-learn"]
+dev = ["pytest"]
+
+[project.gui-scripts]
+zefir-gui = "zefir.gui:main"
+
+[tool.setuptools]
+packages = ["zefir"]
+
+[tool.setuptools.package-data]
+zefir = ["data/*"]
