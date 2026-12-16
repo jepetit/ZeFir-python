@@ -5,10 +5,10 @@ back-trajectory analyses, as a library and a graphical interface.
 
 ## Installation
 
-ZeFir does not need Spyder or Anaconda: only Python 3.9+ and a few libraries
+ZeFir needs Python 3.9+ and a few libraries
 (numpy, scipy, pandas, matplotlib, and Qt for the interface).
 
-**Windows, without Spyder**
+**Windows**
 1. Install Python from https://www.python.org (tick *Add python.exe to PATH*).
 2. Double-click `install_windows.bat` once: it creates a private environment in the
    `.venv` folder next to it and installs ZeFir and its libraries.
